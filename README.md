@@ -19,14 +19,14 @@ r0sc@github:~$ ./stats.sh
  followers : 8
  following : 8
  uptime    : 4y 8m
- languages : Python (1), Rust (1), CSS (1)
+ languages : Rust (1), Python (1), CSS (1)
 
 r0sc@github:~$ ls -t repos/
- r0sc/  # My personal repo
  Rustcord/  # Lightweight unofficial Discord client written from scratch in Rust (egui + tokio)
+ r0sc/  # My personal repo
  r0sc.github.io/
 
-# updated 2026-12-23 05:08 UTC
+# updated 2026-12-23 13:16 UTC
 # stats:end
 
 r0sc@github:~$ _
